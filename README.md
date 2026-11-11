@@ -9,7 +9,7 @@
 > This custom integration uses the same domain (`wattwaechter`) as the official one. As long as it is
 > installed, Home Assistant loads it **instead of** the official integration, so you stay on this old version.
 >
-> **How to switch**
+> **How to switch (installed with HACS)**
 >
 > 1. In HACS, open the WattWächter integration and choose **⋮ → Remove**.
 > 2. Restart Home Assistant.
@@ -19,6 +19,21 @@
 >    and can be deleted.
 > 4. If a device does not come back, delete it under **Settings → Devices & services → WattWächter**
 >    and add it again; it is discovered automatically.
+>
+> **How to switch (installed with the Home Assistant Marketplace)**
+>
+> The Marketplace only uninstalls an integration together with its devices, so they have to be added
+> again afterwards.
+>
+> 1. Uninstall WattWächter Plus in the Marketplace. When it says *WattWächter Plus is in use*, choose
+>    **Delete and uninstall**.
+> 2. Restart Home Assistant.
+> 3. Under **Settings → Devices & services**, your WattWächter devices show up as discovered. Add each of
+>    them with the official integration.
+>
+> Home Assistant remembers deleted devices and entities for 30 days. If you add the devices again within
+> that time, their entity IDs, areas, names you gave them in Home Assistant and the energy statistics of
+> the meter sensors are kept.
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/v/release/SmartCircuits-GmbH/WattWaechter_HA_Integration)](https://github.com/SmartCircuits-GmbH/WattWaechter_HA_Integration/releases)
